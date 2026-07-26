@@ -180,7 +180,7 @@ class ComprehensiveQATestSuite:
             self.log_pass("UI-5", "Language Switcher (EN <-> 繁體中文) Verified")
 
             # Save Screenshot
-            screenshot_path = "/Users/roberto/Documents/workspace/open-viability/qa_v2_screenshot.png"
+            screenshot_path = "/Users/roberto/Documents/workspace/Business-Success-and-Failure-Rate-Calculator/qa_v2_screenshot.png"
             driver.save_screenshot(screenshot_path)
             print(f"  ✓ Saved V2.0 QA Screenshot to: {screenshot_path}", flush=True)
 

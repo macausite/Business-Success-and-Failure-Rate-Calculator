@@ -1,6 +1,6 @@
-# Contributing to open-viability
+# Contributing to Business-Success-and-Failure-Rate-Calculator
 
-Thank you for your interest in contributing to **open-viability**! This document outlines our contribution guidelines, code standards, development setup, and pull request workflows.
+Thank you for your interest in contributing to **Business-Success-and-Failure-Rate-Calculator**! This document outlines our contribution guidelines, code standards, development setup, and pull request workflows.
 
 ---
 
@@ -21,8 +21,8 @@ We are committed to providing an open, welcoming, and inclusive environment. All
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/open-viability/open-viability.git
-cd open-viability
+git clone https://github.com/Business-Success-and-Failure-Rate-Calculator/Business-Success-and-Failure-Rate-Calculator.git
+cd Business-Success-and-Failure-Rate-Calculator
 
 # 2. Setup Python virtual environment
 python3 -m venv .venv

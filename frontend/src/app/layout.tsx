@@ -2,7 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'open-viability | Business Survival & Risk Modeling Engine',
+  title: 'Business Success & Failure Rate Calculator | AI Startup Risk Engine',
   description: 'Privacy-first open-source business success probability, actuarial survival curves, and Monte Carlo financial stress-testing calculator.',
 };
 

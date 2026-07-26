@@ -149,7 +149,7 @@ def test_selenium_ui_e2e():
         print("  ✓ Verified Traditional Chinese (繁體中文) UI & Backend Response Translations")
 
         # Capture verification screenshot
-        screenshot_path = "/Users/roberto/Documents/workspace/open-viability/qa_test_screenshot.png"
+        screenshot_path = "/Users/roberto/Documents/workspace/Business-Success-and-Failure-Rate-Calculator/qa_test_screenshot.png"
         driver.save_screenshot(screenshot_path)
         print(f"  ✓ Saved QA E2E Test Screenshot to: {screenshot_path}")
 

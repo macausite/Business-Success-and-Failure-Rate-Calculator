@@ -1,8 +1,8 @@
-# open-viability Architecture & Mathematical Foundations
+# Business-Success-and-Failure-Rate-Calculator Architecture & Mathematical Foundations
 
 ## 📐 System Architecture Overview
 
-`open-viability` follows a decoupled full-stack architecture designed for privacy-first, zero-telemetry calculation:
+`Business-Success-and-Failure-Rate-Calculator` follows a decoupled full-stack architecture designed for privacy-first, zero-telemetry calculation:
 
 ```
                   +-----------------------------------+

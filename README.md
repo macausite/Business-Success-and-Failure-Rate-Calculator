@@ -206,7 +206,7 @@ print(result["viability_verdict"])      # MODERATE / HIGH / CRITICAL
 ## Project Structure
 
 ```
-open-viability/
+Business-Success-and-Failure-Rate-Calculator/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py                     # FastAPI application entrypoint

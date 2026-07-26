@@ -2,7 +2,7 @@
 
 ## 📊 Dataset Provenance
 
-The actuarial survival curves embedded in `open-viability` (`data/naics_benchmarks.json` and `data/isic_benchmarks.json`) are compiled from official statistical agencies:
+The actuarial survival curves embedded in `Business-Success-and-Failure-Rate-Calculator` (`data/naics_benchmarks.json` and `data/isic_benchmarks.json`) are compiled from official statistical agencies:
 
 1. **U.S. Bureau of Labor Statistics (BLS)**
    - *Dataset*: Business Employment Dynamics (BED) Establishment Survival Statistics.

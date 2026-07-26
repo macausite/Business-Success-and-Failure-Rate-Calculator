@@ -18,7 +18,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api.endpoints import router as api_router
 
 app = FastAPI(
-    title="open-viability API Engine",
+    title="Business-Success-and-Failure-Rate-Calculator API Engine",
     description="Privacy-first open-source business success and failure rate calculator & risk modeling engine",
     version="1.0.0",
     docs_url="/docs",
@@ -41,7 +41,7 @@ app.include_router(api_router)
 def root_status():
     return {
         "status": "online",
-        "service": "open-viability engine API",
+        "service": "Business-Success-and-Failure-Rate-Calculator API",
         "version": "1.0.0",
         "docs": "/docs"
     }

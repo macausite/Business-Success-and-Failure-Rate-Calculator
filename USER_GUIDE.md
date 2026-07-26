@@ -1,7 +1,7 @@
-# open-viability v2.0 AI | User Guide & Operational Manual 📖
+# Business-Success-and-Failure-Rate-Calculator v2.0 AI | User Guide & Operational Manual 📖
 *(企業生存率計算器、DeepSeek AI 創業分析與財務風險精算引擎 - 使用者手冊)*
 
-Welcome to **open-viability v2.0 AI**, a privacy-first actuarial survival probability, pre-startup AI ideation, and financial risk modeling suite powered by DeepSeek AI.
+Welcome to **Business-Success-and-Failure-Rate-Calculator v2.0 AI**, a privacy-first actuarial survival probability, pre-startup AI ideation, and financial risk modeling suite powered by DeepSeek AI.
 
 ---
 
@@ -18,7 +18,7 @@ Welcome to **open-viability v2.0 AI**, a privacy-first actuarial survival probab
 
 ## 🌐 Platform Overview & New v2.0 AI Architecture
 
-**open-viability v2.0 AI** bridges plain-text business descriptions with macro actuarial survival statistics (BLS, OECD, and Greater Bay Area economic data) and machine learning models trained on 50,000+ Crunchbase startups.
+**Business-Success-and-Failure-Rate-Calculator v2.0 AI** bridges plain-text business descriptions with macro actuarial survival statistics (BLS, OECD, and Greater Bay Area economic data) and machine learning models trained on 50,000+ Crunchbase startups.
 
 ### Core Engines & Modules:
 1. **`deepseek_parser.py` (Pre-Startup Ideation Layer)**: Converts free-text business ideas into structured NAICS codes, 12-month itemized launch budgets, estimated CAC/ARPU/burn, and top 3 historical failure patterns.

@@ -1,6 +1,6 @@
 # REST API Specification
 
-The **open-viability** backend exposes RESTful OpenAPI-compliant endpoints served via FastAPI.
+The **Business-Success-and-Failure-Rate-Calculator** backend exposes RESTful OpenAPI-compliant endpoints served via FastAPI.
 
 ## Endpoints Summary
 

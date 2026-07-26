@@ -1,13 +1,13 @@
 # Open Knowledge Governance Model
 
-The **open-viability** project uses a consensus-seeking, maintainer-guided governance model designed for open-source mathematical, financial, and actuarial software tools.
+The **Business-Success-and-Failure-Rate-Calculator** project uses a consensus-seeking, maintainer-guided governance model designed for open-source mathematical, financial, and actuarial software tools.
 
 ---
 
 ## 🏛️ Roles & Responsibilities
 
 ### Maintainers
-Maintainers are community members responsible for the vision, quality, security, and release cadence of `open-viability`. Responsibilities include:
+Maintainers are community members responsible for the vision, quality, security, and release cadence of `Business-Success-and-Failure-Rate-Calculator`. Responsibilities include:
 - Reviewing and merging Pull Requests.
 - Overseeing dataset updates (US BLS, OECD, Eurostat).
 - Ensuring privacy-first zero-telemetry operational policies.

@@ -91,7 +91,7 @@ export default function Home() {
     )}`;
     const downloadAnchor = document.createElement('a');
     downloadAnchor.setAttribute('href', jsonString);
-    downloadAnchor.setAttribute('download', `open-viability-report-${profile.region}-${profile.industry_code}.json`);
+    downloadAnchor.setAttribute('download', `bsfrc-report-${profile.region}-${profile.industry_code}.json`);
     document.body.appendChild(downloadAnchor);
     downloadAnchor.click();
     downloadAnchor.remove();
@@ -230,7 +230,7 @@ export default function Home() {
       <footer className="border-t border-[#2B313A] bg-[#0B0E11] py-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
           <div className="flex items-center space-x-2">
-            <span className="font-bold text-[#F0B90B]">open-viability</span>
+            <span className="font-bold text-[#F0B90B]">Business Success & Failure Rate Calculator</span>
             <span>• {t.footerTag}</span>
           </div>
           <div className="flex items-center space-x-4 text-slate-400 font-mono text-[11px]">

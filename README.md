@@ -1,177 +1,288 @@
-# open-viability v2.0 AI 🚀
-> **Privacy-First Open-Source Pre-Startup DeepSeek Ideation Layer, Actuarial Survival Probability Calculator, and Financial Risk Engine.**
+# Open Viability — AI Startup Risk Engine
 
-`open-viability v2.0 AI` is an open-source actuarial tool, DeepSeek AI prompt parser, and machine learning framework that enables entrepreneurs, venture analysts, and founders to parse business ideas, model failure risk, and generate DeepSeek-R1 strategic business model pivots.
+> **Privacy-first, open-source actuarial risk calculator powered by DeepSeek AI.**  
+> Parse a business idea in plain text → get survival curves, Monte Carlo stress tests, ML viability scores, and strategic pivot recommendations.
 
----
-
-## 🌟 Core Features & Modules
-
-1. **Pre-Startup AI Ideation Layer (`deepseek_parser.py`)**:
-   - Parses plain-text startup descriptions into structured NAICS codes, 12-month itemized launch budgets, estimated CAC/ARPU/burn, and top 3 historical failure patterns. Powered by DeepSeek API (`DEEPSEEK_API_KEY`).
-
-2. **Greater Bay Area (GBA 粵港澳大灣區) & Regional Models (`gba_localization.py`)**:
-   - Regional economic multipliers (1.08x GBA factor) for Hong Kong, Shenzhen, Guangzhou, Macao, Dongguan, and Zhuhai.
-   - Specialized GBA tech sector benchmarks (Smart Hardware, Cross-Border E-Commerce, New Energy Vehicles, FinTech, BioTech, Web3).
-
-3. **DeepSeek-R1 Strategic Turnaround Pivots (`deepseek_pivot.py`)**:
-   - Auto-triggered when 36-month insolvency risk > 60%. Calls DeepSeek-R1 reasoning to generate 3 strategic business model pivots and a 10-question customer validation interview plan.
-
-4. **Multi-Algorithm Machine Learning Suite (`ml_scorer.py`)**:
-   - Cross-evaluates startup profiles across 4 classifiers: **XGBoost Classifier (88%)**, **Random Forest Classifier (85% paper accuracy benchmark)**, **Gradient Boosting Classifier (83%)**, and **Logistic Regression Classifier (76%)**.
-
-5. **Macro Actuarial Survival Engine (`actuarial.py`)**:
-   - Fits 2-parameter Weibull survival distributions $S(t) = e^{-(t/\lambda)^k}$ to model 1- to 10-year business survival decay against US BLS, OECD, and GBA data.
-
-6. **Stochastic Financial Stress-Tester (`monte_carlo.py`)**:
-   - Runs 10,000 Monte Carlo iterations introducing random variance ($\sigma$) to monthly growth and CAC payback. Outputs P10, P50, P90 cash envelopes.
-
-7. **Bilingual Two-Tab Next.js UI & Docker Deployment**:
-   - Tab 1: **Pre-Startup AI Ideation** | Tab 2: **Actuarial Risk Workbench**.
-   - Dynamic English (EN) and Traditional Chinese (繁體中文) localization.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue)](https://python.org)
+[![Next.js 14](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org)
+[![DeepSeek AI](https://img.shields.io/badge/DeepSeek-AI%20Powered-6C63FF)](https://platform.deepseek.com)
 
 ---
 
-## 📋 Comprehensive Function List
+## What it does
 
-| Module | Function ID | Description |
-| :--- | :--- | :--- |
-| **Pre-Startup AI Ideation** | `F0.1` | DeepSeek prompt parser (/ideation/parse) returning NAICS code, budget, and top 3 failure patterns |
-| | `F0.2` | DeepSeek-R1 Pivot & Customer Validation plan generator (/pivot/generate) |
-| **Regional & Sector Selector** | `F1.1` | Region selection (US, EU/OECD, Global Market, GBA 粵港澳大灣區) |
-| | `F1.2` | GBA 6-city economic panel, regional multiplier (1.08x), and sector tags |
-| | `F1.3` | NAICS & ISIC industrial classification standard toggle |
-| | `F1.4` | Dynamic benchmark lookup & pre-population of margins, burn, and seed capital |
-| **Financials & Unit Economics** | `F2.1` | Seed capital reserves ($) and fixed monthly burn ($) sliders |
-| | `F2.2` | Unit economics controls: CAC ($), ARPU ($/mo), Churn Rate (%), MoM Growth (%) |
-| | `F2.3` | Operational scale controls: Team size, Founder experience years, TAM ($M) |
-| **Crunchbase & IP Network** | `F3.1` | Capital history: Total Funding Raised ($) and Funding Rounds Count |
-| | `F3.2` | Velocity & Network: Milestones Count and Executive/Advisor Network Size |
-| | `F3.3` | Investor Toggles: VC Backed, Angel Backed, Top 500 VC / Tier-1 Accelerator |
-| | `F3.4` | Intellectual Property: Patents & IP Assets Count |
-| | `F3.5` | Business Model Type: B2B SaaS, B2C, Marketplace, Smart Hardware |
-| **Computation Engines** | `F4.1` | Actuarial Weibull 1-10 Year Survival Curve ($S(t) = e^{-(t/\lambda)^k}$) |
-| | `F4.2` | 10,000-run Stochastic Monte Carlo Financial Stress Simulation & Cash Envelope |
-| | `F4.3` | 4-Model ML Suite (XGBoost 88%, Random Forest 85%, Gradient Boosting 83%, LogReg 76%) |
-| | `F4.4` | SHAP Feature Attribution Waterfall & Risk Driver Breakdown |
-| | `F4.5` | Ranked Sensitivity Mitigation Levers Generator |
-| **UI/UX & Localization** | `F5.1` | Two-tab navigation & i18n Language Switcher (EN <-> 繁體中文) |
-| | `F5.2` | Executive PDF / JSON Report Export Button |
-| | `F5.3` | Privacy-First In-Memory Computation & Client-side Engine Fallback |
+Open Viability turns a plain-English (or Traditional Chinese) business idea into a full actuarial risk report in under 30 seconds:
+
+| Input | Output |
+|---|---|
+| `"a second hand exchange platform in macau"` | CAME 4791 industry code, $100k seed estimate, 10-year survival curve, 10,000-run Monte Carlo, 4-model ML score, strategic pivots |
 
 ---
 
-## 📦 Python Library / CLI Usage (`pip install open-viability`)
+## Key Features
 
-```python
-from backend.app.core.deepseek_parser import DeepSeekParser
-from backend.app.core.deepseek_pivot import DeepSeekPivotEngine
-from backend.app.core.actuarial import ActuarialEngine
-from backend.app.core.ml_scorer import MLViabilityScorer
+### 🧠 Pre-Startup AI Ideation (DeepSeek)
+- Parses plain-text startup descriptions into structured financial profiles
+- Detects region (Macau / Hong Kong / GBA / US / EU) and selects the correct industry classification system (CAME / HSIC / GB_T4754 / NAICS / ISIC) automatically
+- DeepSeek **semantic industry verifier** — validates and corrects industry codes even when an existing code is wrong for the business type
+- Outputs: 12-month itemised budget, CAC / ARPU / burn, team size, market size, competitive moat matrix, GTM channel mix, top 3 historical failure patterns
 
-# 1. DeepSeek Pre-Startup Prompt Parser
-parser = DeepSeekParser()
-idea_res = parser.parse_idea("A smart home IoT hardware device brand in Shenzhen", lang="en")
-print("Parsed NAICS Code:", idea_res["industry_code"])
-print("12-Month Itemized Budget:", idea_res["itemized_budget_12m"])
-print("Top 3 Failure Warnings:", idea_res["top_3_failure_patterns"])
+### 📊 Actuarial Survival Engine
+- 2-parameter Weibull survival distribution: $S(t) = e^{-(t/\lambda)^k}$
+- 1–10 year survival probability curves calibrated to BLS, OECD, and GBA regional data
+- Greater Bay Area (GBA 粵港澳大灣區) 1.08× regional multiplier for Macau, Hong Kong, Shenzhen, Guangzhou, Dongguan, and Zhuhai
 
-# 2. Multi-Model ML Viability Scorer
-scorer = MLViabilityScorer()
-ml_res = scorer.predict(
-    initial_capital=300000.0,
-    monthly_revenue=15000.0,
-    monthly_burn=28000.0,
-    gross_margin=45.0,
-    founder_experience_years=6.0,
-    team_size=6,
-    market_size_millions=500.0,
-    competition_intensity=3,
-    funding_total_usd=400000.0,
-    funding_rounds=2,
-    milestones_count=4,
-    relationships_count=8,
-    has_vc=True,
-    has_top_tier_investor=True,
-    patents_count=2,
-    business_model="HARDWARE",
-    lang="zh-TW"
-)
-print("Multi-Model Breakdown:", ml_res["model_breakdown"])
+### 🎲 Monte Carlo Financial Stress Tester
+- 10,000 stochastic iterations with randomised burn, growth, and CAC variance
+- P10 / P50 / P90 cash envelope outputs
+- 36-month insolvency probability scoring
 
-# 3. DeepSeek-R1 Pivot & Customer Validation Generator
-pivot_engine = DeepSeekPivotEngine()
-pivots = pivot_engine.generate_pivot_and_validation(
-    business_profile={"business_model": "HARDWARE", "monthly_burn_fixed": 35000},
-    insolvency_risk_pct=75.0,
-    lang="zh-TW"
-)
-print("Strategic Pivots:", pivots["strategic_pivots"])
-print("10-Question Validation Plan:", pivots["customer_validation_plan"])
+### 🤖 4-Algorithm ML Viability Suite
+| Model | Benchmark Accuracy |
+|---|---|
+| XGBoost Classifier | 88% |
+| Random Forest | 85% |
+| Gradient Boosting | 83% |
+| Logistic Regression | 76% |
+
+### 🔄 DeepSeek-R1 Strategic Pivot Engine
+- Auto-triggered when 36-month insolvency risk > 60% or ML score < 45
+- Generates 3 strategic business model pivots
+- Produces a 10-question customer validation interview plan
+
+### 🌏 Industry Benchmark Coverage
+
+| System | Region | Example Sectors |
+|---|---|---|
+| CAME | Macau | E-Commerce, Education, Gaming, FinTech, Tourism |
+| HSIC | Hong Kong | Retail, Finance, Logistics, Healthcare |
+| GB/T 4754 | Greater China / GBA | Manufacturing, Tech, Consumer |
+| NAICS | United States | SaaS, Hardware, Food & Beverage |
+| ISIC | Europe / Global | All major sectors |
+
+---
+
+## Quick Start
+
+### Prerequisites
+- Python 3.9+
+- Node.js 18+
+- A [DeepSeek API key](https://platform.deepseek.com)
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/macausite/Business-Success-and-Failure-Rate-Calculator.git
+cd Business-Success-and-Failure-Rate-Calculator
+```
+
+### 2. Set up your API key
+```bash
+cp .env.example .env
+# Edit .env and set your DEEPSEEK_API_KEY
+```
+
+### 3. Start both services (one command)
+```bash
+./start.sh
+```
+
+| Service | URL |
+|---|---|
+| Frontend (Next.js) | http://localhost:3005 |
+| Backend API (FastAPI) | http://localhost:8080 |
+| Swagger API Docs | http://localhost:8080/docs |
+
+### Docker alternative
+```bash
+export DEEPSEEK_API_KEY="your-api-key"
+docker compose up --build
 ```
 
 ---
 
-## 🏗️ Directory Structure
+## How to Use
+
+### Tab 1 — Pre-Startup AI Ideation
+
+1. Type your business idea in plain English or Traditional Chinese
+2. Click **Analyse with DeepSeek**
+3. Review the generated industry classification, budget, moat matrix, and failure patterns
+4. Click **Use These Results** to pass everything to the Actuarial Risk Workbench
+
+> If the industry code looks wrong, use the ✨ AI remap button in the industry search bar to trigger DeepSeek semantic re-mapping.
+
+### Tab 2 — Actuarial Risk Workbench
+
+1. Adjust financial inputs (capital, burn, CAC, ARPU, churn, growth)
+2. Select your region and industry
+3. Click **Calculate** to run all four engines simultaneously
+4. Review survival curve, Monte Carlo envelope, ML scores, and sensitivity levers
+
+---
+
+## API Reference
+
+### POST `/api/v1/ideation/parse`
+Parse a plain-text business idea into a full financial profile.
+
+```bash
+curl -X POST http://localhost:8080/api/v1/ideation/parse \
+  -H "Content-Type: application/json" \
+  -d '{"idea_prompt": "a second hand exchange platform in macau", "lang": "en"}'
+```
+
+### POST `/api/v1/ideation/map-industry`
+DeepSeek AI industry code mapper — maps any business description to the closest official benchmark code.
+
+```bash
+curl -X POST "http://localhost:8080/api/v1/ideation/map-industry?idea_prompt=a+second+hand+exchange+platform+in+macau&system=CAME"
+```
+
+### POST `/api/v1/viability/calculate`
+Full actuarial + Monte Carlo + ML pipeline in one call.
+
+### POST `/api/v1/pivot/generate`
+Generate DeepSeek-R1 strategic pivots and customer validation plan.
+
+### GET `/api/v1/benchmarks/industries?system=CAME`
+List all benchmark codes for a given classification system.
+
+Full API specification: [`docs/API_SPECIFICATION.md`](docs/API_SPECIFICATION.md)
+
+---
+
+## Python SDK Usage
+
+```python
+from backend.app.core.deepseek_parser import DeepSeekParser
+from backend.app.core.actuarial import ActuarialEngine
+from backend.app.core.ml_scorer import MLViabilityScorer
+
+# 1. Parse a business idea
+parser = DeepSeekParser()
+profile = parser.parse_idea("a second hand exchange platform in macau", lang="en")
+print(profile["industry_code"])      # 4791
+print(profile["industry_name"])      # Macau CAME 4791: E-Commerce, Second-Hand Exchange & Retail Marketplace
+print(profile["itemized_budget_12m"]) # {'payroll': ..., 'marketing': ..., 'overhead': ...}
+
+# 2. Run the actuarial survival engine
+engine = ActuarialEngine(system="CAME", region="GBA")
+curve = engine.generate_survival_curve(
+    code="4791",
+    initial_capital=100000,
+    monthly_burn=18000,
+    monthly_revenue=8000,
+    gross_margin=48.0,
+    founder_experience_years=4.0
+)
+print(curve["survival_1yr_pct"])  # e.g. 78.0
+
+# 3. ML viability score
+scorer = MLViabilityScorer()
+result = scorer.predict(
+    initial_capital=100000,
+    monthly_revenue=8000,
+    monthly_burn=18000,
+    gross_margin=48.0,
+    founder_experience_years=4.0,
+    team_size=3,
+    market_size_millions=200.0,
+    competition_intensity=3,
+    business_model="MARKETPLACE"
+)
+print(result["viability_score"])        # 0–100
+print(result["viability_verdict"])      # MODERATE / HIGH / CRITICAL
+```
+
+---
+
+## Project Structure
 
 ```
 open-viability/
 ├── backend/
 │   ├── app/
-│   │   ├── main.py                   # FastAPI application entrypoint
-│   │   ├── api/                      # REST endpoints (/ideation/parse, /pivot/generate, /viability/calculate)
+│   │   ├── main.py                     # FastAPI application entrypoint
+│   │   ├── api/
+│   │   │   ├── endpoints.py            # REST API routes
+│   │   │   └── schemas.py              # Pydantic request/response models
 │   │   ├── core/
-│   │   │   ├── deepseek_parser.py    # Pre-startup prompt parser using DeepSeek API
-│   │   │   ├── gba_localization.py   # GBA 6-city economic benchmarks & 1.08x multiplier
-│   │   │   ├── deepseek_pivot.py     # DeepSeek-R1 pivot & 10-question customer validation plan
-│   │   │   ├── actuarial.py          # Actuarial Weibull survival curve generator
-│   │   │   ├── monte_carlo.py        # 10,000-iteration cash flow simulator
-│   │   │   ├── ml_scorer.py          # 4-algorithm ML suite (XGBoost, RF 85%, GB, LogReg)
-│   │   │   └── sensitivity.py        # Variable sensitivity & lever optimization engine
-│   │   └── data/                     # Datasets (BLS, OECD, Eurostat, ISIC, GBA)
-│   ├── tests/                        # Pytest & Selenium automated QA test suite
+│   │   │   ├── deepseek_parser.py      # AI ideation parser + semantic industry verifier
+│   │   │   ├── deepseek_pivot.py       # DeepSeek-R1 strategic pivot engine
+│   │   │   ├── actuarial.py            # Weibull survival curve engine
+│   │   │   ├── monte_carlo.py          # 10,000-run stochastic stress tester
+│   │   │   ├── ml_scorer.py            # 4-model ML viability suite
+│   │   │   ├── sensitivity.py          # Sensitivity lever ranking engine
+│   │   │   └── gba_localization.py     # GBA regional multiplier & city benchmarks
+│   │   └── data/
+│   │       ├── came_benchmarks.json    # Macau CAME industry benchmarks
+│   │       ├── hsic_benchmarks.json    # Hong Kong HSIC industry benchmarks
+│   │       ├── gb_benchmarks.json      # China GB/T 4754 benchmarks
+│   │       ├── naics_benchmarks.json   # US NAICS benchmarks
+│   │       └── isic_benchmarks.json    # International ISIC benchmarks
+│   ├── tests/                          # Pytest unit + Selenium E2E test suite
 │   ├── requirements.txt
 │   └── Dockerfile
 ├── frontend/
 │   ├── src/
-│   │   ├── app/                      # Next.js two-tab pages & layout
-│   │   ├── components/               # PreStartupIdeation, DeepSeekPivotCard, CalculatorForm
-│   │   └── lib/                      # API client, types, and i18n dictionary
+│   │   ├── app/                        # Next.js pages & layout
+│   │   └── components/                 # PreStartupIdeation, CalculatorForm, Charts
 │   ├── package.json
 │   └── Dockerfile
+├── docs/
+│   ├── API_SPECIFICATION.md
+│   └── KNOWLEDGE.md                    # Google Knowledge Format documentation
+├── .env.example                        # Environment variable template (no secrets)
+├── .gitignore
 ├── docker-compose.yml
-├── USER_GUIDE.md                     # Bilingual User Guide & Operational Manual
-├── LICENSE (MIT)
+├── start.sh                            # One-command startup script
 └── README.md
 ```
 
 ---
 
-## 🐳 Running with Docker (`docker compose up --build`)
+## Environment Variables
 
-Set your DeepSeek API Key in environment or `.env`:
-```bash
-export DEEPSEEK_API_KEY="your-deepseek-api-key"
-docker compose up --build
-```
+| Variable | Required | Description |
+|---|---|---|
+| `DEEPSEEK_API_KEY` | ✅ Yes | Your DeepSeek platform API key |
+| `PORT` | No | Backend port (default: `8080`) |
+| `NEXT_PUBLIC_API_URL` | No | Frontend API base URL (default: `http://localhost:8080/api/v1`) |
+| `DEEPSEEK_MODEL` | No | Model override (default: `deepseek-v4-flash`) |
 
-- **Frontend Workbench**: `http://localhost:3000`
-- **FastAPI Engine API**: `http://localhost:8000/docs`
+> ⚠️ **Never commit `.env`** — it is protected by `.gitignore`. Use `.env.example` as the template.
 
 ---
 
-## 🧪 Testing
+## Testing
 
-Run PyTest unit tests and Selenium Automated E2E test suite:
 ```bash
 # Backend unit tests
-PYTHONPATH=. pytest backend/tests
+cd backend
+PYTHONPATH=. pytest tests/ -v
 
-# Selenium E2E automated QA test suite
-python3 backend/tests/full_function_qa_test.py
+# Live DeepSeek integration test
+PYTHONPATH=. pytest tests/test_deepseek_live.py -v
+
+# Full E2E QA suite
+python3 tests/full_function_qa_test.py
 ```
 
 ---
 
-## 📄 License
-Distributed under the [MIT License](LICENSE).
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines. All contributions are welcome — bug fixes, new benchmark data, UI improvements, and new regional classification systems.
+
+---
+
+## Security
+
+API keys are loaded from `.env` and never logged or transmitted beyond the DeepSeek API endpoint. See [SECURITY.md](SECURITY.md) to report vulnerabilities.
+
+---
+
+## License
+
+Distributed under the [MIT License](LICENSE). © 2026 Open Viability Contributors.

@@ -1,0 +1,240 @@
+{
+  "8299": {
+    "code": "8299",
+    "name": "China GB/T 4754-8299: Education & EdTech Services",
+    "name_zh": "中國國標 GB/T 4754-8299: 教育輔助服務、AI 智慧學習與導師平台 (門類 P)",
+    "sector": "Education & EdTech",
+    "sector_zh": "大灣區 EdTech 國標",
+    "weibull_shape_k": 1.42,
+    "weibull_scale_lambda": 9.0,
+    "yearly_survival_rates": {
+      "1": 81.0, "2": 68.0, "3": 58.0, "4": 50.0, "5": 44.0,
+      "6": 39.0, "7": 35.0, "8": 32.0, "9": 29.0, "10": 26.5
+    },
+    "avg_gross_margin": 62.0,
+    "avg_monthly_burn": 16000,
+    "median_seed_capital": 140000,
+    "failure_risk_factors": ["Exam Season Churn", "Tutor Disintermediation", "Double Reduction Policy Compliance"]
+  },
+  "6511": {
+    "code": "6511",
+    "name": "China GB/T 4754-6511: Software Development, SaaS & Artificial Intelligence",
+    "name_zh": "中國國標 GB/T 4754-6511: 軟件開發、SaaS 與人工智能應用服務 (門類 I)",
+    "sector": "Information & Tech",
+    "sector_zh": "中國軟件與 AI 國標",
+    "weibull_shape_k": 1.46,
+    "weibull_scale_lambda": 9.8,
+    "yearly_survival_rates": {
+      "1": 84.0, "2": 72.5, "3": 63.0, "4": 55.0, "5": 49.0,
+      "6": 44.0, "7": 40.0, "8": 36.5, "9": 33.5, "10": 31.0
+    },
+    "avg_gross_margin": 74.0,
+    "avg_monthly_burn": 26000,
+    "median_seed_capital": 150000,
+    "failure_risk_factors": ["High Developer Salary", "Enterprise Procurement Latency"]
+  },
+  "3990": {
+    "code": "3990",
+    "name": "China GB/T 4754-3990: Smart Hardware & Consumer Electronics Manufacturing (GBA)",
+    "name_zh": "中國國標 GB/T 4754-3990: 智能硬件、物聯網設備與電子器件製造 (門類 C)",
+    "sector": "Manufacturing",
+    "sector_zh": "大灣區智能製造國標",
+    "weibull_shape_k": 1.52,
+    "weibull_scale_lambda": 11.5,
+    "yearly_survival_rates": {
+      "1": 87.0, "2": 76.0, "3": 67.5, "4": 60.0, "5": 54.0,
+      "6": 49.0, "7": 44.5, "8": 40.5, "9": 37.0, "10": 34.0
+    },
+    "avg_gross_margin": 45.0,
+    "avg_monthly_burn": 30000,
+    "median_seed_capital": 320000,
+    "failure_risk_factors": ["Tooling & Moulding CapEx Overrun", "Supply Chain Disruption"]
+  },
+  "5292": {
+    "code": "5292",
+    "name": "China GB/T 4754-5292: Cross-Border E-Commerce & Internet Retail",
+    "name_zh": "中國國標 GB/T 4754-5292: 廣州/深圳跨境電商、獨立站與互聯網零售 (門類 F)",
+    "sector": "E-Commerce",
+    "sector_zh": "大灣區跨境電商國標",
+    "weibull_shape_k": 1.38,
+    "weibull_scale_lambda": 8.5,
+    "yearly_survival_rates": {
+      "1": 78.0, "2": 64.0, "3": 53.0, "4": 44.0, "5": 37.5,
+      "6": 32.5, "7": 28.5, "8": 25.0, "9": 22.0, "10": 20.0
+    },
+    "avg_gross_margin": 50.0,
+    "avg_monthly_burn": 20000,
+    "median_seed_capital": 180000,
+    "failure_risk_factors": ["High CAC Paid Ad Bidding", "Inventory Working Capital Lockup"]
+  },
+  "6210": {
+    "code": "6210",
+    "name": "China GB/T 4754-6210: Catering & Food Service Chains",
+    "name_zh": "中國國標 GB/T 4754-6210: 餐飲服務、連鎖茶飲與特色美食 (門類 H)",
+    "sector": "Food & Beverage",
+    "sector_zh": "大灣區餐飲國標",
+    "weibull_shape_k": 1.25,
+    "weibull_scale_lambda": 7.2,
+    "yearly_survival_rates": {
+      "1": 74.0, "2": 56.0, "3": 44.0, "4": 35.0, "5": 29.0,
+      "6": 24.0, "7": 20.0, "8": 17.0, "9": 14.5, "10": 12.5
+    },
+    "avg_gross_margin": 58.0,
+    "avg_monthly_burn": 24000,
+    "median_seed_capital": 150000,
+    "failure_risk_factors": ["Commercial Shop Rent", "Footfall Volatility"]
+  },
+  "6610": {
+    "code": "6610",
+    "name": "China GB/T 4754-6610: FinTech & Internet Financial Services",
+    "name_zh": "中國國標 GB/T 4754-6610: 金融科技、數字支付與供應鏈金融 (門類 J)",
+    "sector": "Finance & FinTech",
+    "sector_zh": "大灣區金融科技國標",
+    "weibull_shape_k": 1.44,
+    "weibull_scale_lambda": 10.2,
+    "yearly_survival_rates": {
+      "1": 83.0, "2": 71.0, "3": 62.0, "4": 54.0, "5": 48.0,
+      "6": 43.0, "7": 39.0, "8": 35.5, "9": 32.5, "10": 30.0
+    },
+    "avg_gross_margin": 72.0,
+    "avg_monthly_burn": 28000,
+    "median_seed_capital": 250000,
+    "failure_risk_factors": ["Financial Regulatory Scrutiny", "Data Privacy Compliance"]
+  },
+  "8310": {
+    "code": "8310",
+    "name": "China GB/T 4754-8310: Bio-Medicine & Medical Device Manufacturing",
+    "name_zh": "中國國標 GB/T 4754-8310: 生物醫藥、基因檢測與高端醫療器械 (門類 Q)",
+    "sector": "Healthcare & BioTech",
+    "sector_zh": "大灣區生技醫療國標",
+    "weibull_shape_k": 1.50,
+    "weibull_scale_lambda": 12.0,
+    "yearly_survival_rates": {
+      "1": 87.0, "2": 77.0, "3": 69.0, "4": 62.0, "5": 56.5,
+      "6": 51.5, "7": 47.5, "8": 44.0, "9": 41.0, "10": 38.0
+    },
+    "avg_gross_margin": 66.0,
+    "avg_monthly_burn": 42000,
+    "median_seed_capital": 480000,
+    "failure_risk_factors": ["NMPA Medical Approval Cycles", "R&D Cash Burn Rate"]
+  },
+  "7210": {
+    "code": "7210",
+    "name": "China GB/T 4754-7210: Enterprise Management & Consulting",
+    "name_zh": "中國國標 GB/T 4754-7210: 企業管理諮詢、知識產權與法務 (門類 L)",
+    "sector": "Professional Services",
+    "sector_zh": "大灣區專業服務國標",
+    "weibull_shape_k": 1.35,
+    "weibull_scale_lambda": 9.5,
+    "yearly_survival_rates": {
+      "1": 81.5, "2": 69.0, "3": 59.0, "4": 51.5, "5": 45.0,
+      "6": 40.0, "7": 36.0, "8": 32.5, "9": 29.5, "10": 27.0
+    },
+    "avg_gross_margin": 60.0,
+    "avg_monthly_burn": 14000,
+    "median_seed_capital": 90000,
+    "failure_risk_factors": ["B2B Contract Payment Delays", "Client Acquisition CAC"]
+  },
+  "4710": {
+    "code": "4710",
+    "name": "China GB/T 4754-4710: Civil Engineering & Construction",
+    "name_zh": "中國國標 GB/T 4754-4710: 建築工程、基礎設施與室內設計 (門類 E)",
+    "sector": "Construction",
+    "sector_zh": "大灣區建築國標",
+    "weibull_shape_k": 1.28,
+    "weibull_scale_lambda": 8.0,
+    "yearly_survival_rates": {
+      "1": 77.0, "2": 62.5, "3": 51.5, "4": 42.5, "5": 36.0,
+      "6": 31.0, "7": 26.5, "8": 23.0, "9": 20.0, "10": 17.5
+    },
+    "avg_gross_margin": 22.0,
+    "avg_monthly_burn": 32000,
+    "median_seed_capital": 280000,
+    "failure_risk_factors": ["Supply Chain Materials Costs", "Real Estate Capital Cycles"]
+  },
+  "8810": {
+    "code": "8810",
+    "name": "China GB/T 4754-8810: Culture, Gaming & Digital Content",
+    "name_zh": "中國國標 GB/T 4754-8810: 文化藝術、網絡遊戲與數字內容 (門類 R)",
+    "sector": "Digital Entertainment",
+    "sector_zh": "大灣區文娛國標",
+    "weibull_shape_k": 1.32,
+    "weibull_scale_lambda": 8.5,
+    "yearly_survival_rates": {
+      "1": 79.0, "2": 65.0, "3": 54.5, "4": 46.0, "5": 39.5,
+      "6": 34.5, "7": 30.5, "8": 27.0, "9": 24.0, "10": 21.5
+    },
+    "avg_gross_margin": 75.0,
+    "avg_monthly_burn": 20000,
+    "median_seed_capital": 120000,
+    "failure_risk_factors": ["Game Publishing License Approvals", "User Acquisition Costs"]
+  },
+  "0100": {
+    "code": "0100",
+    "name": "China GB/T 4754-0100: Modern Agriculture & Smart Agritech",
+    "name_zh": "中國國標 GB/T 4754-0100: 現代農業、智慧預製菜與農產品加工 (門類 A)",
+    "sector": "Agritech",
+    "sector_zh": "大灣區農業與智慧農科",
+    "weibull_shape_k": 1.30,
+    "weibull_scale_lambda": 8.2,
+    "yearly_survival_rates": {
+      "1": 77.0, "2": 62.0, "3": 51.0, "4": 42.0, "5": 35.5,
+      "6": 30.5, "7": 26.5, "8": 23.0, "9": 20.0, "10": 17.5
+    },
+    "avg_gross_margin": 32.0,
+    "avg_monthly_burn": 20000,
+    "median_seed_capital": 180000,
+    "failure_risk_factors": ["Raw Commodity Price Volatility", "Cold Chain Logistics CapEx"]
+  },
+  "5410": {
+    "code": "5410",
+    "name": "China GB/T 4754-5410: Smart Logistics & Cold Chain Freight",
+    "name_zh": "中國國標 GB/T 4754-5410: 智慧物流、冷鏈物流與快遞轉運 (門類 G)",
+    "sector": "Logistics & Cold Chain",
+    "sector_zh": "大灣區物流與冷鏈",
+    "weibull_shape_k": 1.36,
+    "weibull_scale_lambda": 9.0,
+    "yearly_survival_rates": {
+      "1": 80.5, "2": 66.5, "3": 56.0, "4": 48.0, "5": 41.5,
+      "6": 36.5, "7": 32.5, "8": 29.0, "9": 26.0, "10": 23.5
+    },
+    "avg_gross_margin": 28.0,
+    "avg_monthly_burn": 30000,
+    "median_seed_capital": 300000,
+    "failure_risk_factors": ["Warehouse Real Estate Rent", "Fuel Surcharges"]
+  },
+  "7010": {
+    "code": "7010",
+    "name": "China GB/T 4754-7010: Commercial Real Estate & Industrial Parks",
+    "name_zh": "中國國標 GB/T 4754-7010: 商業地產開發、科技園區營運與物業 (門類 K)",
+    "sector": "Real Estate & Industrial Parks",
+    "sector_zh": "大灣區地產與產業園區",
+    "weibull_shape_k": 1.35,
+    "weibull_scale_lambda": 9.2,
+    "yearly_survival_rates": {
+      "1": 81.0, "2": 67.0, "3": 57.0, "4": 49.0, "5": 43.0,
+      "6": 38.0, "7": 34.0, "8": 30.5, "9": 27.5, "10": 25.0
+    },
+    "avg_gross_margin": 48.0,
+    "avg_monthly_burn": 25000,
+    "median_seed_capital": 250000,
+    "failure_risk_factors": ["Tenant Lease Occupancy Rates", "Capital Liquidity"]
+  },
+  "8010": {
+    "code": "8010",
+    "name": "China GB/T 4754-8010: Personal Care, Beauty & Household Services",
+    "name_zh": "中國國標 GB/T 4754-8010: 美容美髮、家政服務與居民生活服務 (門類 O)",
+    "sector": "Personal Services",
+    "sector_zh": "大灣區個人與居民服務",
+    "weibull_shape_k": 1.22,
+    "weibull_scale_lambda": 7.1,
+    "yearly_survival_rates": {
+      "1": 73.0, "2": 55.0, "3": 43.0, "4": 34.0, "5": 27.5,
+      "6": 22.5, "7": 18.5, "8": 15.5, "9": 13.0, "10": 11.0
+    },
+    "avg_gross_margin": 52.0,
+    "avg_monthly_burn": 15000,
+    "median_seed_capital": 100000,
+    "failure_risk_factors": ["High Staff Churn", "Store Rent Costs"]
+  }
+}

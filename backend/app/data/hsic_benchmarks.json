@@ -1,0 +1,240 @@
+{
+  "8549": {
+    "code": "8549",
+    "name": "Hong Kong HSIC 8549: Education, Tutoring & EdTech Services",
+    "name_zh": "香港 HSIC 8549: 教育支援服務、補習中心與 AI 學習系統 (Section P)",
+    "sector": "Education & EdTech",
+    "sector_zh": "香港教育與 EdTech",
+    "weibull_shape_k": 1.40,
+    "weibull_scale_lambda": 8.8,
+    "yearly_survival_rates": {
+      "1": 80.0, "2": 67.0, "3": 57.0, "4": 49.0, "5": 43.0,
+      "6": 38.0, "7": 34.0, "8": 31.0, "9": 28.0, "10": 25.5
+    },
+    "avg_gross_margin": 60.0,
+    "avg_monthly_burn": 16000,
+    "median_seed_capital": 140000,
+    "failure_risk_factors": ["Post-Exam Season Churn", "Tutor Disintermediation", "EDB School Registration Compliance"]
+  },
+  "5610": {
+    "code": "5610",
+    "name": "Hong Kong HSIC 5610: Food & Beverage, Snack Shop & Local Dining",
+    "name_zh": "香港 HSIC 5610: 地道街頭小食店 (魚蛋/雞蛋仔)、茶餐廳與餐飲服務 (Section I)",
+    "sector": "Food & Beverage",
+    "sector_zh": "香港餐飲與小食店",
+    "weibull_shape_k": 1.34,
+    "weibull_scale_lambda": 7.8,
+    "yearly_survival_rates": {
+      "1": 75.0, "2": 58.0, "3": 47.0, "4": 38.5, "5": 32.0,
+      "6": 27.0, "7": 23.0, "8": 20.0, "9": 17.5, "10": 15.5
+    },
+    "avg_gross_margin": 62.0,
+    "avg_monthly_burn": 28000,
+    "median_seed_capital": 120000,
+    "failure_risk_factors": ["High Street-Level Commercial Rent", "Raw Ingredient Inflation", "Manpower Shortage"]
+  },
+  "6201": {
+    "code": "6201",
+    "name": "Hong Kong HSIC 6201: Information Technology & Software Development",
+    "name_zh": "香港 HSIC 6201: 資訊科技、系統整合與 AI 軟體開發 (Section J)",
+    "sector": "Information & Tech",
+    "sector_zh": "香港資訊科技與 AI",
+    "weibull_shape_k": 1.45,
+    "weibull_scale_lambda": 9.5,
+    "yearly_survival_rates": {
+      "1": 83.0, "2": 71.0, "3": 61.5, "4": 54.0, "5": 48.0,
+      "6": 43.0, "7": 39.0, "8": 35.5, "9": 32.5, "10": 30.0
+    },
+    "avg_gross_margin": 75.0,
+    "avg_monthly_burn": 28000,
+    "median_seed_capital": 160000,
+    "failure_risk_factors": ["High Talent Payroll", "B2B Sales Latency"]
+  },
+  "2610": {
+    "code": "2610",
+    "name": "Hong Kong HSIC 2610: Electronic Components & Smart Hardware Trading",
+    "name_zh": "香港 HSIC 2610: 電子零組件與智能硬體跨境貿易 (Section C)",
+    "sector": "Electronics & Trade",
+    "sector_zh": "電子貿易與硬體",
+    "weibull_shape_k": 1.50,
+    "weibull_scale_lambda": 11.2,
+    "yearly_survival_rates": {
+      "1": 86.0, "2": 75.0, "3": 66.0, "4": 59.0, "5": 53.0,
+      "6": 48.0, "7": 43.5, "8": 39.5, "9": 36.0, "10": 33.0
+    },
+    "avg_gross_margin": 42.0,
+    "avg_monthly_burn": 32000,
+    "median_seed_capital": 300000,
+    "failure_risk_factors": ["Supply Chain Inventory Lockup", "Freight Volatility"]
+  },
+  "4791": {
+    "code": "4791",
+    "name": "Hong Kong HSIC 4791: Cross-Border E-Commerce & Retail Portal",
+    "name_zh": "香港 HSIC 4791: 網上零售、跨境電商與獨立站 (Section G)",
+    "sector": "Retail & E-Commerce",
+    "sector_zh": "跨境電商與零售",
+    "weibull_shape_k": 1.35,
+    "weibull_scale_lambda": 8.0,
+    "yearly_survival_rates": {
+      "1": 77.0, "2": 62.0, "3": 51.0, "4": 42.5, "5": 36.0,
+      "6": 31.0, "7": 27.0, "8": 24.0, "9": 21.5, "10": 19.5
+    },
+    "avg_gross_margin": 52.0,
+    "avg_monthly_burn": 20000,
+    "median_seed_capital": 180000,
+    "failure_risk_factors": ["Paid Social Ad CPI Inflation", "Customs Compliance Ban"]
+  },
+  "6411": {
+    "code": "6411",
+    "name": "Hong Kong HSIC 6411: FinTech, Wealth Management & Asset Management",
+    "name_zh": "香港 HSIC 6411: 金融科技、財富管理與資產管理 (Section K)",
+    "sector": "Finance & FinTech",
+    "sector_zh": "香港金融科技",
+    "weibull_shape_k": 1.46,
+    "weibull_scale_lambda": 10.5,
+    "yearly_survival_rates": {
+      "1": 84.0, "2": 72.5, "3": 63.5, "4": 56.0, "5": 50.0,
+      "6": 45.0, "7": 41.0, "8": 37.5, "9": 34.5, "10": 32.0
+    },
+    "avg_gross_margin": 76.0,
+    "avg_monthly_burn": 32000,
+    "median_seed_capital": 280000,
+    "failure_risk_factors": ["SFC Regulatory Licensing", "Compliance & Cybersecurity Costs"]
+  },
+  "8610": {
+    "code": "8610",
+    "name": "Hong Kong HSIC 8610: Medical Clinics, Biotech & Healthcare",
+    "name_zh": "香港 HSIC 8610: 醫療診所、生物科技與健康管理 (Section Q)",
+    "sector": "Healthcare & BioTech",
+    "sector_zh": "香港醫療與生技",
+    "weibull_shape_k": 1.52,
+    "weibull_scale_lambda": 12.0,
+    "yearly_survival_rates": {
+      "1": 87.0, "2": 77.0, "3": 69.0, "4": 62.0, "5": 56.5,
+      "6": 51.5, "7": 47.5, "8": 44.0, "9": 41.0, "10": 38.0
+    },
+    "avg_gross_margin": 68.0,
+    "avg_monthly_burn": 40000,
+    "median_seed_capital": 450000,
+    "failure_risk_factors": ["High Doctor Salary Overhead", "Medical Liability Insurance"]
+  },
+  "7410": {
+    "code": "7410",
+    "name": "Hong Kong HSIC 7410: Corporate Advisory, Legal & Accounting",
+    "name_zh": "香港 HSIC 7410: 企業顧問、法律審計與會計諮詢 (Section M)",
+    "sector": "Professional Services",
+    "sector_zh": "香港專業諮詢",
+    "weibull_shape_k": 1.36,
+    "weibull_scale_lambda": 9.8,
+    "yearly_survival_rates": {
+      "1": 82.5, "2": 70.0, "3": 60.5, "4": 53.0, "5": 47.0,
+      "6": 42.0, "7": 38.0, "8": 34.5, "9": 31.5, "10": 29.0
+    },
+    "avg_gross_margin": 64.0,
+    "avg_monthly_burn": 18000,
+    "median_seed_capital": 110000,
+    "failure_risk_factors": ["Client Retainer Churn", "Sales Pipeline Latency"]
+  },
+  "4100": {
+    "code": "4100",
+    "name": "Hong Kong HSIC 4100: Commercial Building Construction & Fit-Out",
+    "name_zh": "香港 HSIC 4100: 商業建築工程、室內裝修與地產發展 (Section F)",
+    "sector": "Construction & Real Estate",
+    "sector_zh": "香港建築與地產",
+    "weibull_shape_k": 1.28,
+    "weibull_scale_lambda": 8.2,
+    "yearly_survival_rates": {
+      "1": 78.0, "2": 64.0, "3": 53.0, "4": 44.5, "5": 38.0,
+      "6": 33.0, "7": 28.5, "8": 25.0, "9": 22.0, "10": 19.5
+    },
+    "avg_gross_margin": 24.0,
+    "avg_monthly_burn": 35000,
+    "median_seed_capital": 300000,
+    "failure_risk_factors": ["Cash Flow Receivables Slippage", "Subcontractor Insolvency"]
+  },
+  "9200": {
+    "code": "9200",
+    "name": "Hong Kong HSIC 9200: Digital Media, Film & Cultural Entertainment",
+    "name_zh": "香港 HSIC 9200: 數位媒體、電影動漫與文化娛樂 (Section R)",
+    "sector": "Media & Entertainment",
+    "sector_zh": "香港影視文創",
+    "weibull_shape_k": 1.31,
+    "weibull_scale_lambda": 8.5,
+    "yearly_survival_rates": {
+      "1": 79.0, "2": 65.0, "3": 54.5, "4": 46.0, "5": 39.5,
+      "6": 34.5, "7": 30.5, "8": 27.0, "9": 24.0, "10": 21.5
+    },
+    "avg_gross_margin": 60.0,
+    "avg_monthly_burn": 25000,
+    "median_seed_capital": 150000,
+    "failure_risk_factors": ["Audience Taste Shift", "Monetization Bottleneck"]
+  },
+  "0100": {
+    "code": "0100",
+    "name": "Hong Kong HSIC 0100: Agriculture, Hydroponics & Local Organic Farming",
+    "name_zh": "香港 HSIC 0100: 精緻水培農業、有機水產與綠色食品 (Section A)",
+    "sector": "Agriculture & Farming",
+    "sector_zh": "香港農業與有機水培",
+    "weibull_shape_k": 1.27,
+    "weibull_scale_lambda": 7.6,
+    "yearly_survival_rates": {
+      "1": 75.0, "2": 59.0, "3": 48.0, "4": 40.0, "5": 34.0,
+      "6": 29.0, "7": 25.0, "8": 21.5, "9": 18.5, "10": 16.5
+    },
+    "avg_gross_margin": 36.0,
+    "avg_monthly_burn": 18000,
+    "median_seed_capital": 150000,
+    "failure_risk_factors": ["New Territories Land Lease Renewals", "Extreme Weather Typhoons"]
+  },
+  "5200": {
+    "code": "5200",
+    "name": "Hong Kong HSIC 5200: Maritime Shipping, Air Freight & Logistics",
+    "name_zh": "香港 HSIC 5200: 國際海運航運、航空貨運與物流倉儲 (Section H)",
+    "sector": "Logistics & Shipping",
+    "sector_zh": "香港物流與國際航運",
+    "weibull_shape_k": 1.35,
+    "weibull_scale_lambda": 8.8,
+    "yearly_survival_rates": {
+      "1": 80.0, "2": 65.0, "3": 54.0, "4": 45.0, "5": 38.5,
+      "6": 33.5, "7": 29.0, "8": 25.5, "9": 22.5, "10": 20.0
+    },
+    "avg_gross_margin": 30.0,
+    "avg_monthly_burn": 28000,
+    "median_seed_capital": 250000,
+    "failure_risk_factors": ["Global Freight Spot Rate Drops", "Port Fuel Surcharges"]
+  },
+  "6810": {
+    "code": "6810",
+    "name": "Hong Kong HSIC 6810: Commercial Real Estate & Property Management",
+    "name_zh": "香港 HSIC 6810: 商業地產租賃、物業管理與代理服務 (Section L)",
+    "sector": "Real Estate",
+    "sector_zh": "香港地產與物業管理",
+    "weibull_shape_k": 1.38,
+    "weibull_scale_lambda": 9.4,
+    "yearly_survival_rates": {
+      "1": 82.0, "2": 68.0, "3": 58.0, "4": 50.0, "5": 44.0,
+      "6": 39.0, "7": 35.0, "8": 31.5, "9": 28.5, "10": 26.0
+    },
+    "avg_gross_margin": 54.0,
+    "avg_monthly_burn": 22000,
+    "median_seed_capital": 200000,
+    "failure_risk_factors": ["HIBOR Interest Rate Cycles", "Commercial Vacancy Rates"]
+  },
+  "9600": {
+    "code": "9600",
+    "name": "Hong Kong HSIC 9600: Personal Beauty, Fitness & Wellness Centers",
+    "name_zh": "香港 HSIC 9600: 美容美甲、健身瑜珈與生活個人服務 (Section S)",
+    "sector": "Personal Services & Wellness",
+    "sector_zh": "香港美容與個人服務",
+    "weibull_shape_k": 1.24,
+    "weibull_scale_lambda": 7.3,
+    "yearly_survival_rates": {
+      "1": 74.0, "2": 57.0, "3": 45.0, "4": 36.0, "5": 29.5,
+      "6": 24.5, "7": 20.5, "8": 17.5, "9": 15.0, "10": 13.0
+    },
+    "avg_gross_margin": 58.0,
+    "avg_monthly_burn": 22000,
+    "median_seed_capital": 160000,
+    "failure_risk_factors": ["Commercial Rent Pressure", "High Trainer/Stylist Turnover"]
+  }
+}

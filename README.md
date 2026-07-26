@@ -93,6 +93,12 @@ cp .env.example .env
 | Backend API (FastAPI) | http://localhost:8080 |
 | Swagger API Docs | http://localhost:8080/docs |
 
+### 4. Stop all services
+```bash
+./stop.sh
+```
+Gracefully sends `SIGTERM` to both services, then `SIGKILL` if they don't exit within 1 second.
+
 ### Docker alternative
 ```bash
 export DEEPSEEK_API_KEY="your-api-key"
@@ -237,6 +243,7 @@ open-viability/
 ├── .gitignore
 ├── docker-compose.yml
 ├── start.sh                            # One-command startup script
+├── stop.sh                             # Graceful shutdown script
 └── README.md
 ```
 
